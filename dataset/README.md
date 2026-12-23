@@ -1,7 +1,7 @@
 # CAN Forensic-Readiness Testbed: dataset
 
 Normalized CAN frame packages and the combined dataset behind the testbed paper
-"Reproducible and Forensic-Ready Software-Defined CAN Testbed for Automotive Cybersecurity" (SBESC 2026, under review).
+"Reproducible and Forensic-Ready Software-Defined CAN Testbed for Automotive Cybersecurity" (CCECE 2027, under review).
 The schema is documented in `schema.md`/`data_dictionary.md` when present and in the header of every `frames_normalized.csv`.
 
 ## Scope
