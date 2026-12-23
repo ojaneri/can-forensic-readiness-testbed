@@ -93,3 +93,12 @@ synthetic ECUs of Exp. 006 send three IDs every 50.4 ms and one every 403 ms. Th
 and the injector share the payload tail of the spoofed 0x100 frames, so the spoofing results of that strategy do not
 show that it generalizes to other payloads. The results show how the bench exposes shortcut learning in the triage
 models; they do not measure detection performance on vehicles.
+
+## Post-hoc check: reverse direction of the z-score detector
+
+`scripts/zscore_reverse_direction.py` (written on 2026-12-23, after the paper's reviews; it changes no earlier file) applies the frozen
+`zfit`/`zflag` of `strategies_eval_B.py` in four directions and writes `runs/2026-11-05_runA/derived_zscore_reverse_direction.json`.
+Run it after the commands above. Result: fitted on the first 120 windows of run A it flags 100 % of the 360 normal windows of run B
+(threshold 8.0); fitted on run B it flags 90.6 % (326 of 360) of the normal windows of run A (threshold 15.24), through the speed
+standard deviation alone. The ECU speed profile is random in run A and smooth in runs B and C, so the failures coincide with that
+change; no run isolates it. In-run references (fit and test on the same run) flag 0 % of the normal windows.

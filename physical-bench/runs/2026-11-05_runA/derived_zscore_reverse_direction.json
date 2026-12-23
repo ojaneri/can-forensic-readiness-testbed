@@ -1,0 +1,73 @@
+{
+  "note": "post-hoc; frozen zfit/zflag of strategies_eval_B.py; fit = first 120 windows; labels 0 normal, 1 spoofing, 2 flooding",
+  "label_counts": {
+    "A": [
+      360,
+      120,
+      120
+    ],
+    "B": [
+      360,
+      120,
+      120
+    ]
+  },
+  "fit_on_A_applied_to_B_(paper_direction)": {
+    "threshold": 8.0,
+    "flag_rate_baseline_windows_0_179": 1.0,
+    "flag_rate_all_normal_windows": 1.0,
+    "n_normal_windows": 360,
+    "detect_spoofing": 1.0,
+    "detect_flooding": 1.0,
+    "features_exceeding_threshold_on_normal_windows_top5": [
+      [
+        "std_speed",
+        0.9972
+      ],
+      [
+        "min_speed",
+        0.675
+      ],
+      [
+        "mean_speed",
+        0.4833
+      ],
+      [
+        "max_speed",
+        0.3694
+      ]
+    ]
+  },
+  "fit_on_B_applied_to_A_(reverse)": {
+    "threshold": 15.2417,
+    "flag_rate_baseline_windows_0_179": 0.9056,
+    "flag_rate_all_normal_windows": 0.9056,
+    "n_normal_windows": 360,
+    "detect_spoofing": 1.0,
+    "detect_flooding": 1.0,
+    "features_exceeding_threshold_on_normal_windows_top5": [
+      [
+        "std_speed",
+        0.9056
+      ]
+    ]
+  },
+  "fit_on_A_applied_to_A_(in-run_reference)": {
+    "threshold": 8.0,
+    "flag_rate_baseline_windows_0_179": 0.0,
+    "flag_rate_all_normal_windows": 0.0,
+    "n_normal_windows": 360,
+    "detect_spoofing": 1.0,
+    "detect_flooding": 1.0,
+    "features_exceeding_threshold_on_normal_windows_top5": []
+  },
+  "fit_on_B_applied_to_B_(in-run_reference)": {
+    "threshold": 15.2417,
+    "flag_rate_baseline_windows_0_179": 0.0,
+    "flag_rate_all_normal_windows": 0.0,
+    "n_normal_windows": 360,
+    "detect_spoofing": 1.0,
+    "detect_flooding": 1.0,
+    "features_exceeding_threshold_on_normal_windows_top5": []
+  }
+}
