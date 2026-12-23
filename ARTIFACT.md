@@ -41,6 +41,9 @@ The demos fetch JSON files, which browsers block from `file://`. Serve the repos
 
 The demos replay stored artifacts. They do not transmit CAN frames or perform live attacks.
 
+Licence note: the repository is MIT-licensed, except that `dataset/experiments/008_external_icsim_replay/raw_icsim_sample-can.log`
+comes from the GPL-3.0 ICSim project and is redistributed with its licence (`ICSim_LICENSE` in the same folder).
+
 ## Important interpretation boundary
 
 The rule-based triage results are label-consistency and forensic-screening sanity checks. They are not a real-world IDS benchmark.

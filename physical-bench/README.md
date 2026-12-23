@@ -66,8 +66,8 @@ Check file integrity with `sha256sum -c MANIFEST.sha256` from this directory.
 
 ## Frozen scripts
 
-`strategies_eval_B.py` and `strategies_eval_C.py` were frozen by file timestamp (2026-11-05 20:14:55 and 20:36:07,
-UTC-3, as recorded in the as-run files) and by as-run SHA-256 (`scripts/AS_RUN_SHA256.txt`). The hash list was published
+`strategies_eval_B.py` and `strategies_eval_C.py` were frozen by file timestamp (modification times 2026-11-05 20:14:41 and
+20:35:59, UTC-3, of the as-run files; the captures began at 20:16:35 and 20:36:22) and by as-run SHA-256 (`scripts/AS_RUN_SHA256.txt`). The hash list was published
 in this repository on 2026-11-05 at 21:19, after the captures, so the timing is not independently timestamped. The
 docstrings of the deposited copies state the intent of the freeze; they are not evidence of its timing. The as-run files
 themselves are in `scripts/as_run/`; check them with
