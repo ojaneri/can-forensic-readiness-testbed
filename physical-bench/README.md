@@ -114,7 +114,7 @@ and the IsolationForest of S3 over the same seeds. At seed 42 and factor 2.0 it 
 `derived_strategies_eval_C.json`, `derived_strategies_eval.json`, `derived_strategies_eval_B.json` and
 `derived_zscore_reverse_direction.json` (14 checks in the `consistency` block of the output; exit status 1 otherwise).
 Run it after the five commands above and `zscore_reverse_direction.py`; it writes `runs/2026-11-05_runC/derived_sweeps_v059.json`
-(its console output is in `derived_sweeps_v059_stdout.txt`, a few minutes on one 8-vCPU host). Software of the deposited
+(its console output is in `derived_sweeps_v059_stdout.txt`, one to two minutes on one 8-vCPU host). Software of the deposited
 output: Python 3.12.3, numpy 2.4.6, scikit-learn 1.9.0; other versions can give other forests.
 
 Forest rows, seeds 0-9, fraction of each attacker's 44 windows decided correctly (S5, S20, S50: spoofing at 5, 20, 50 Hz;
