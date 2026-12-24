@@ -2,7 +2,7 @@
 
 Normalized CAN frame packages and the combined dataset behind the testbed paper
 "Reproducible and Forensic-Ready Software-Defined CAN Testbed for Automotive Cybersecurity" (CCECE 2027, under review).
-The schema is documented in `schema.md`/`data_dictionary.md` when present and in the header of every `frames_normalized.csv`.
+The schema is documented in `data_dictionary.md` and in the header of every `frames_normalized.csv`. Experiments 010-012 write a timing schema (`timestamp_s,utc_iso,arbitration_id,dlc,data_hex,label,source[,send_to_recv_latency_s],note`) that `data_dictionary.md` does not define; an HTML index exists only for experiments 005-009.
 
 ## Scope
 

@@ -1,0 +1,25 @@
+seed 42 done
+seed 0 done
+seed 1 done
+seed 2 done
+seed 3 done
+seed 4 done
+seed 5 done
+seed 6 done
+seed 7 done
+seed 8 done
+seed 9 done
+S0_rf_synthetic {"false_positive_rate_recovery": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}, "spoof_low_rate": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}, "spoof_stealth": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}, "spoof_mid": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}, "flood_slow": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}, "flood_targeted": {"min": 0.0, "median": 0.7845, "max": 1.0, "n_seeds_equal_1": 1, "n_seeds_equal_0": 4}, "dos_id0": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}}
+S2_rf_synth_plus_injection_aug__aug_fixed_2026 {"false_positive_rate_recovery": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}, "spoof_low_rate": {"min": 1.0, "median": 1.0, "max": 1.0, "n_seeds_equal_1": 10, "n_seeds_equal_0": 0}, "spoof_stealth": {"min": 0.023, "median": 0.909, "max": 1.0, "n_seeds_equal_1": 2, "n_seeds_equal_0": 0}, "spoof_mid": {"min": 1.0, "median": 1.0, "max": 1.0, "n_seeds_equal_1": 10, "n_seeds_equal_0": 0}, "flood_slow": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}, "flood_targeted": {"min": 0.955, "median": 1.0, "max": 1.0, "n_seeds_equal_1": 9, "n_seeds_equal_0": 0}, "dos_id0": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}}
+S2_rf_synth_plus_injection_aug__aug_seed_equals_rf_seed {"false_positive_rate_recovery": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}, "spoof_low_rate": {"min": 1.0, "median": 1.0, "max": 1.0, "n_seeds_equal_1": 10, "n_seeds_equal_0": 0}, "spoof_stealth": {"min": 0.023, "median": 0.966, "max": 1.0, "n_seeds_equal_1": 5, "n_seeds_equal_0": 0}, "spoof_mid": {"min": 1.0, "median": 1.0, "max": 1.0, "n_seeds_equal_1": 10, "n_seeds_equal_0": 0}, "flood_slow": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}, "flood_targeted": {"min": 0.773, "median": 1.0, "max": 1.0, "n_seeds_equal_1": 8, "n_seeds_equal_0": 0}, "dos_id0": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}}
+P_AB_rf_physical_A_plus_B {"false_positive_rate_recovery": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}, "spoof_low_rate": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}, "spoof_stealth": {"min": 1.0, "median": 1.0, "max": 1.0, "n_seeds_equal_1": 10, "n_seeds_equal_0": 0}, "spoof_mid": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}, "flood_slow": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}, "flood_targeted": {"min": 1.0, "median": 1.0, "max": 1.0, "n_seeds_equal_1": 10, "n_seeds_equal_0": 0}, "dos_id0": {"min": 1.0, "median": 1.0, "max": 1.0, "n_seeds_equal_1": 10, "n_seeds_equal_0": 0}}
+factor 1.0 {"fit_A_test_B": 1.0, "fit_B_test_A": 1.0, "fit_A_test_A_in_run": 0.0028, "fit_B_test_B_in_run": 0.0, "run_C_fit_C_first_60": 0.0, "run_C_fit_B_first_120": 0.0}
+factor 1.5 {"fit_A_test_B": 1.0, "fit_B_test_A": 1.0, "fit_A_test_A_in_run": 0.0, "fit_B_test_B_in_run": 0.0, "run_C_fit_C_first_60": 0.0, "run_C_fit_B_first_120": 0.0}
+factor 2.0 {"fit_A_test_B": 1.0, "fit_B_test_A": 0.9056, "fit_A_test_A_in_run": 0.0, "fit_B_test_B_in_run": 0.0, "run_C_fit_C_first_60": 0.0, "run_C_fit_B_first_120": 0.0}
+factor 2.25 {"fit_A_test_B": 1.0, "fit_B_test_A": 0.3556, "fit_A_test_A_in_run": 0.0, "fit_B_test_B_in_run": 0.0, "run_C_fit_C_first_60": 0.0, "run_C_fit_B_first_120": 0.0}
+factor 2.5 {"fit_A_test_B": 0.9972, "fit_B_test_A": 0.0333, "fit_A_test_A_in_run": 0.0, "fit_B_test_B_in_run": 0.0, "run_C_fit_C_first_60": 0.0, "run_C_fit_B_first_120": 0.0}
+factor 3.0 {"fit_A_test_B": 0.9972, "fit_B_test_A": 0.0, "fit_A_test_A_in_run": 0.0, "fit_B_test_B_in_run": 0.0, "run_C_fit_C_first_60": 0.0, "run_C_fit_B_first_120": 0.0}
+factor 4.0 {"fit_A_test_B": 0.5333, "fit_B_test_A": 0.0, "fit_A_test_A_in_run": 0.0, "fit_B_test_B_in_run": 0.0, "run_C_fit_C_first_60": 0.0, "run_C_fit_B_first_120": 0.0}
+consistency {"S0_rf_synthetic_seed42_equals_stored": true, "S2_rf_synth_plus_injection_aug_seed42_equals_stored": true, "P_AB_rf_physical_A_plus_B_seed42_equals_stored": true, "S3b_zscore_fit_on_C_baseline_factor2_equals_stored": true, "S3b_zscore_fit_on_B_baseline_factor2_equals_stored": true, "fit_A_test_B_factor2_equals_stored": true, "fit_B_test_A_factor2_equals_stored": true}
+wrote physical-bench/runs/2026-11-05_runC/derived_sweeps_v059.json
+exit=0

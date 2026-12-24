@@ -4,6 +4,7 @@ title: "CAN Forensic-Readiness Testbed"
 authors:
   - family-names: "Janeri Filho"
     given-names: "Osvaldo"
+version: "v0.5.9"
 year: 2026
 doi: "10.5281/zenodo.20541106"
 url: "https://doi.org/10.5281/zenodo.20541106"

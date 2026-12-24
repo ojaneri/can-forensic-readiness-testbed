@@ -28,13 +28,15 @@ Rules:
 2. Predict `spoofing` when decoded speed on ID `0x100` exceeds 130 km/h.
 3. Otherwise predict `normal` for baseline/recovery traffic.
 
-Results over 615 windows:
+Results over 6,615 windows (3,969 normal, 1,323 spoofing, 1,323 flooding; see `tables/rule_based_triage_metrics.json`):
 
-- Accuracy: 0.9984
-- Macro-F1: 0.9982
-- Normal F1: 0.9986
+- Accuracy: 0.9998
+- Macro-F1: 0.9998
+- Normal F1: 0.9999
 - Spoofing F1: 1.0
-- Flooding F1: 0.996
+- Flooding F1: 0.9996
+
+The labels come from the same framework that creates the traces, so these values are a label-consistency sanity check, not an independent evaluation. An earlier version of this file reported 615 windows and 0.9984; the numbers above are the ones stored in `tables/rule_based_triage_metrics.json`.
 
 Additional files:
 

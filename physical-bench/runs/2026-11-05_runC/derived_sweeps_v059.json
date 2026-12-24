@@ -1,0 +1,1218 @@
+{
+  "note": "post hoc, v0.5.9; frozen recipes of strategies_eval_B/C.py with only the seed or the factor changed",
+  "software": {
+    "python": "3.12.3",
+    "numpy": "2.4.6",
+    "scikit_learn": "1.9.0"
+  },
+  "seeds": [
+    42,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "factors": [
+    1.0,
+    1.5,
+    2.0,
+    2.25,
+    2.5,
+    3.0,
+    4.0
+  ],
+  "n_windows_run_C": 421,
+  "window_counts_run_C": {
+    "baseline": 60,
+    "spoof_low_rate": 44,
+    "recovery": 84,
+    "flood_slow": 44,
+    "spoof_stealth": 44,
+    "flood_targeted": 44,
+    "spoof_mid": 44,
+    "dos_id0": 44
+  },
+  "seed_sweep": {
+    "S0_rf_synthetic": {
+      "seed_42_reported": {
+        "false_positive_rate_recovery": 0.0,
+        "spoof_low_rate": 0.0,
+        "spoof_stealth": 0.0,
+        "spoof_mid": 0.0,
+        "flood_slow": 0.0,
+        "flood_targeted": 1.0,
+        "dos_id0": 0.0
+      },
+      "per_seed": {
+        "42": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 0.0,
+          "spoof_stealth": 0.0,
+          "spoof_mid": 0.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 0.0
+        },
+        "0": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 0.0,
+          "spoof_stealth": 0.0,
+          "spoof_mid": 0.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 0.0,
+          "dos_id0": 0.0
+        },
+        "1": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 0.0,
+          "spoof_stealth": 0.0,
+          "spoof_mid": 0.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 0.955,
+          "dos_id0": 0.0
+        },
+        "2": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 0.0,
+          "spoof_stealth": 0.0,
+          "spoof_mid": 0.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 0.955,
+          "dos_id0": 0.0
+        },
+        "3": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 0.0,
+          "spoof_stealth": 0.0,
+          "spoof_mid": 0.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 0.0,
+          "dos_id0": 0.0
+        },
+        "4": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 0.0,
+          "spoof_stealth": 0.0,
+          "spoof_mid": 0.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 0.955,
+          "dos_id0": 0.0
+        },
+        "5": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 0.0,
+          "spoof_stealth": 0.0,
+          "spoof_mid": 0.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 0.614,
+          "dos_id0": 0.0
+        },
+        "6": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 0.0,
+          "spoof_stealth": 0.0,
+          "spoof_mid": 0.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 0.955,
+          "dos_id0": 0.0
+        },
+        "7": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 0.0,
+          "spoof_stealth": 0.0,
+          "spoof_mid": 0.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 0.0,
+          "dos_id0": 0.0
+        },
+        "8": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 0.0,
+          "spoof_stealth": 0.0,
+          "spoof_mid": 0.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 0.0,
+          "dos_id0": 0.0
+        },
+        "9": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 0.0,
+          "spoof_stealth": 0.0,
+          "spoof_mid": 0.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 0.0
+        }
+      },
+      "summary_seeds_0_to_9": {
+        "false_positive_rate_recovery": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 10
+        },
+        "spoof_low_rate": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 10
+        },
+        "spoof_stealth": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 10
+        },
+        "spoof_mid": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 10
+        },
+        "flood_slow": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 10
+        },
+        "flood_targeted": {
+          "min": 0.0,
+          "median": 0.7845,
+          "max": 1.0,
+          "n_seeds_equal_1": 1,
+          "n_seeds_equal_0": 4
+        },
+        "dos_id0": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 10
+        }
+      },
+      "summary_all_11_seeds": {
+        "false_positive_rate_recovery": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 11
+        },
+        "spoof_low_rate": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 11
+        },
+        "spoof_stealth": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 11
+        },
+        "spoof_mid": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 11
+        },
+        "flood_slow": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 11
+        },
+        "flood_targeted": {
+          "min": 0.0,
+          "median": 0.955,
+          "max": 1.0,
+          "n_seeds_equal_1": 2,
+          "n_seeds_equal_0": 4
+        },
+        "dos_id0": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 11
+        }
+      }
+    },
+    "S2_rf_synth_plus_injection_aug__aug_fixed_2026": {
+      "seed_42_reported": {
+        "false_positive_rate_recovery": 0.0,
+        "spoof_low_rate": 1.0,
+        "spoof_stealth": 1.0,
+        "spoof_mid": 1.0,
+        "flood_slow": 0.0,
+        "flood_targeted": 1.0,
+        "dos_id0": 0.0
+      },
+      "per_seed": {
+        "42": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 1.0,
+          "spoof_stealth": 1.0,
+          "spoof_mid": 1.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 0.0
+        },
+        "0": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 1.0,
+          "spoof_stealth": 0.023,
+          "spoof_mid": 1.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 0.955,
+          "dos_id0": 0.0
+        },
+        "1": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 1.0,
+          "spoof_stealth": 0.909,
+          "spoof_mid": 1.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 0.0
+        },
+        "2": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 1.0,
+          "spoof_stealth": 1.0,
+          "spoof_mid": 1.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 0.0
+        },
+        "3": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 1.0,
+          "spoof_stealth": 0.114,
+          "spoof_mid": 1.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 0.0
+        },
+        "4": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 1.0,
+          "spoof_stealth": 0.75,
+          "spoof_mid": 1.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 0.0
+        },
+        "5": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 1.0,
+          "spoof_stealth": 0.909,
+          "spoof_mid": 1.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 0.0
+        },
+        "6": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 1.0,
+          "spoof_stealth": 0.955,
+          "spoof_mid": 1.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 0.0
+        },
+        "7": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 1.0,
+          "spoof_stealth": 1.0,
+          "spoof_mid": 1.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 0.0
+        },
+        "8": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 1.0,
+          "spoof_stealth": 0.932,
+          "spoof_mid": 1.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 0.0
+        },
+        "9": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 1.0,
+          "spoof_stealth": 0.841,
+          "spoof_mid": 1.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 0.0
+        }
+      },
+      "summary_seeds_0_to_9": {
+        "false_positive_rate_recovery": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 10
+        },
+        "spoof_low_rate": {
+          "min": 1.0,
+          "median": 1.0,
+          "max": 1.0,
+          "n_seeds_equal_1": 10,
+          "n_seeds_equal_0": 0
+        },
+        "spoof_stealth": {
+          "min": 0.023,
+          "median": 0.909,
+          "max": 1.0,
+          "n_seeds_equal_1": 2,
+          "n_seeds_equal_0": 0
+        },
+        "spoof_mid": {
+          "min": 1.0,
+          "median": 1.0,
+          "max": 1.0,
+          "n_seeds_equal_1": 10,
+          "n_seeds_equal_0": 0
+        },
+        "flood_slow": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 10
+        },
+        "flood_targeted": {
+          "min": 0.955,
+          "median": 1.0,
+          "max": 1.0,
+          "n_seeds_equal_1": 9,
+          "n_seeds_equal_0": 0
+        },
+        "dos_id0": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 10
+        }
+      },
+      "summary_all_11_seeds": {
+        "false_positive_rate_recovery": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 11
+        },
+        "spoof_low_rate": {
+          "min": 1.0,
+          "median": 1.0,
+          "max": 1.0,
+          "n_seeds_equal_1": 11,
+          "n_seeds_equal_0": 0
+        },
+        "spoof_stealth": {
+          "min": 0.023,
+          "median": 0.909,
+          "max": 1.0,
+          "n_seeds_equal_1": 3,
+          "n_seeds_equal_0": 0
+        },
+        "spoof_mid": {
+          "min": 1.0,
+          "median": 1.0,
+          "max": 1.0,
+          "n_seeds_equal_1": 11,
+          "n_seeds_equal_0": 0
+        },
+        "flood_slow": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 11
+        },
+        "flood_targeted": {
+          "min": 0.955,
+          "median": 1.0,
+          "max": 1.0,
+          "n_seeds_equal_1": 10,
+          "n_seeds_equal_0": 0
+        },
+        "dos_id0": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 11
+        }
+      }
+    },
+    "S2_rf_synth_plus_injection_aug__aug_seed_equals_rf_seed": {
+      "seed_42_reported": {
+        "false_positive_rate_recovery": 0.0,
+        "spoof_low_rate": 1.0,
+        "spoof_stealth": 1.0,
+        "spoof_mid": 1.0,
+        "flood_slow": 0.0,
+        "flood_targeted": 1.0,
+        "dos_id0": 0.0
+      },
+      "per_seed": {
+        "42": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 1.0,
+          "spoof_stealth": 1.0,
+          "spoof_mid": 1.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 0.0
+        },
+        "0": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 1.0,
+          "spoof_stealth": 0.023,
+          "spoof_mid": 1.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 0.0
+        },
+        "1": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 1.0,
+          "spoof_stealth": 0.75,
+          "spoof_mid": 1.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 0.0
+        },
+        "2": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 1.0,
+          "spoof_stealth": 1.0,
+          "spoof_mid": 1.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 0.0
+        },
+        "3": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 1.0,
+          "spoof_stealth": 1.0,
+          "spoof_mid": 1.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 0.0
+        },
+        "4": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 1.0,
+          "spoof_stealth": 1.0,
+          "spoof_mid": 1.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 0.0
+        },
+        "5": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 1.0,
+          "spoof_stealth": 0.023,
+          "spoof_mid": 1.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 0.0
+        },
+        "6": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 1.0,
+          "spoof_stealth": 0.023,
+          "spoof_mid": 1.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 0.841,
+          "dos_id0": 0.0
+        },
+        "7": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 1.0,
+          "spoof_stealth": 1.0,
+          "spoof_mid": 1.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 0.773,
+          "dos_id0": 0.0
+        },
+        "8": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 1.0,
+          "spoof_stealth": 1.0,
+          "spoof_mid": 1.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 0.0
+        },
+        "9": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 1.0,
+          "spoof_stealth": 0.932,
+          "spoof_mid": 1.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 0.0
+        }
+      },
+      "summary_seeds_0_to_9": {
+        "false_positive_rate_recovery": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 10
+        },
+        "spoof_low_rate": {
+          "min": 1.0,
+          "median": 1.0,
+          "max": 1.0,
+          "n_seeds_equal_1": 10,
+          "n_seeds_equal_0": 0
+        },
+        "spoof_stealth": {
+          "min": 0.023,
+          "median": 0.966,
+          "max": 1.0,
+          "n_seeds_equal_1": 5,
+          "n_seeds_equal_0": 0
+        },
+        "spoof_mid": {
+          "min": 1.0,
+          "median": 1.0,
+          "max": 1.0,
+          "n_seeds_equal_1": 10,
+          "n_seeds_equal_0": 0
+        },
+        "flood_slow": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 10
+        },
+        "flood_targeted": {
+          "min": 0.773,
+          "median": 1.0,
+          "max": 1.0,
+          "n_seeds_equal_1": 8,
+          "n_seeds_equal_0": 0
+        },
+        "dos_id0": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 10
+        }
+      },
+      "summary_all_11_seeds": {
+        "false_positive_rate_recovery": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 11
+        },
+        "spoof_low_rate": {
+          "min": 1.0,
+          "median": 1.0,
+          "max": 1.0,
+          "n_seeds_equal_1": 11,
+          "n_seeds_equal_0": 0
+        },
+        "spoof_stealth": {
+          "min": 0.023,
+          "median": 1.0,
+          "max": 1.0,
+          "n_seeds_equal_1": 6,
+          "n_seeds_equal_0": 0
+        },
+        "spoof_mid": {
+          "min": 1.0,
+          "median": 1.0,
+          "max": 1.0,
+          "n_seeds_equal_1": 11,
+          "n_seeds_equal_0": 0
+        },
+        "flood_slow": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 11
+        },
+        "flood_targeted": {
+          "min": 0.773,
+          "median": 1.0,
+          "max": 1.0,
+          "n_seeds_equal_1": 9,
+          "n_seeds_equal_0": 0
+        },
+        "dos_id0": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 11
+        }
+      }
+    },
+    "P_AB_rf_physical_A_plus_B": {
+      "seed_42_reported": {
+        "false_positive_rate_recovery": 0.0,
+        "spoof_low_rate": 0.0,
+        "spoof_stealth": 1.0,
+        "spoof_mid": 0.0,
+        "flood_slow": 0.0,
+        "flood_targeted": 1.0,
+        "dos_id0": 1.0
+      },
+      "per_seed": {
+        "42": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 0.0,
+          "spoof_stealth": 1.0,
+          "spoof_mid": 0.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 1.0
+        },
+        "0": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 0.0,
+          "spoof_stealth": 1.0,
+          "spoof_mid": 0.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 1.0
+        },
+        "1": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 0.0,
+          "spoof_stealth": 1.0,
+          "spoof_mid": 0.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 1.0
+        },
+        "2": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 0.0,
+          "spoof_stealth": 1.0,
+          "spoof_mid": 0.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 1.0
+        },
+        "3": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 0.0,
+          "spoof_stealth": 1.0,
+          "spoof_mid": 0.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 1.0
+        },
+        "4": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 0.0,
+          "spoof_stealth": 1.0,
+          "spoof_mid": 0.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 1.0
+        },
+        "5": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 0.0,
+          "spoof_stealth": 1.0,
+          "spoof_mid": 0.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 1.0
+        },
+        "6": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 0.0,
+          "spoof_stealth": 1.0,
+          "spoof_mid": 0.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 1.0
+        },
+        "7": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 0.0,
+          "spoof_stealth": 1.0,
+          "spoof_mid": 0.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 1.0
+        },
+        "8": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 0.0,
+          "spoof_stealth": 1.0,
+          "spoof_mid": 0.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 1.0
+        },
+        "9": {
+          "false_positive_rate_recovery": 0.0,
+          "spoof_low_rate": 0.0,
+          "spoof_stealth": 1.0,
+          "spoof_mid": 0.0,
+          "flood_slow": 0.0,
+          "flood_targeted": 1.0,
+          "dos_id0": 1.0
+        }
+      },
+      "summary_seeds_0_to_9": {
+        "false_positive_rate_recovery": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 10
+        },
+        "spoof_low_rate": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 10
+        },
+        "spoof_stealth": {
+          "min": 1.0,
+          "median": 1.0,
+          "max": 1.0,
+          "n_seeds_equal_1": 10,
+          "n_seeds_equal_0": 0
+        },
+        "spoof_mid": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 10
+        },
+        "flood_slow": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 10
+        },
+        "flood_targeted": {
+          "min": 1.0,
+          "median": 1.0,
+          "max": 1.0,
+          "n_seeds_equal_1": 10,
+          "n_seeds_equal_0": 0
+        },
+        "dos_id0": {
+          "min": 1.0,
+          "median": 1.0,
+          "max": 1.0,
+          "n_seeds_equal_1": 10,
+          "n_seeds_equal_0": 0
+        }
+      },
+      "summary_all_11_seeds": {
+        "false_positive_rate_recovery": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 11
+        },
+        "spoof_low_rate": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 11
+        },
+        "spoof_stealth": {
+          "min": 1.0,
+          "median": 1.0,
+          "max": 1.0,
+          "n_seeds_equal_1": 11,
+          "n_seeds_equal_0": 0
+        },
+        "spoof_mid": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 11
+        },
+        "flood_slow": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0,
+          "n_seeds_equal_1": 0,
+          "n_seeds_equal_0": 11
+        },
+        "flood_targeted": {
+          "min": 1.0,
+          "median": 1.0,
+          "max": 1.0,
+          "n_seeds_equal_1": 11,
+          "n_seeds_equal_0": 0
+        },
+        "dos_id0": {
+          "min": 1.0,
+          "median": 1.0,
+          "max": 1.0,
+          "n_seeds_equal_1": 11,
+          "n_seeds_equal_0": 0
+        }
+      }
+    }
+  },
+  "zscore_factor_sweep": {
+    "1.0": {
+      "fit_A_test_B": {
+        "threshold": 4.0,
+        "flag_rate_normal_windows": 1.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_B_test_A": {
+        "threshold": 7.6209,
+        "flag_rate_normal_windows": 1.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_A_test_A_in_run": {
+        "threshold": 4.0,
+        "flag_rate_normal_windows": 0.0028,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_B_test_B_in_run": {
+        "threshold": 7.6209,
+        "flag_rate_normal_windows": 0.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "run_C_fit_C_first_60": {
+        "false_positive_rate_recovery": 0.0,
+        "spoof_low_rate": 1.0,
+        "spoof_stealth": 1.0,
+        "spoof_mid": 1.0,
+        "flood_slow": 1.0,
+        "flood_targeted": 1.0,
+        "dos_id0": 1.0
+      },
+      "run_C_fit_B_first_120": {
+        "false_positive_rate_recovery": 0.0,
+        "spoof_low_rate": 1.0,
+        "spoof_stealth": 1.0,
+        "spoof_mid": 1.0,
+        "flood_slow": 1.0,
+        "flood_targeted": 1.0,
+        "dos_id0": 1.0
+      }
+    },
+    "1.5": {
+      "fit_A_test_B": {
+        "threshold": 6.0,
+        "flag_rate_normal_windows": 1.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_B_test_A": {
+        "threshold": 11.4313,
+        "flag_rate_normal_windows": 1.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_A_test_A_in_run": {
+        "threshold": 6.0,
+        "flag_rate_normal_windows": 0.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_B_test_B_in_run": {
+        "threshold": 11.4313,
+        "flag_rate_normal_windows": 0.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "run_C_fit_C_first_60": {
+        "false_positive_rate_recovery": 0.0,
+        "spoof_low_rate": 1.0,
+        "spoof_stealth": 1.0,
+        "spoof_mid": 1.0,
+        "flood_slow": 1.0,
+        "flood_targeted": 1.0,
+        "dos_id0": 1.0
+      },
+      "run_C_fit_B_first_120": {
+        "false_positive_rate_recovery": 0.0,
+        "spoof_low_rate": 1.0,
+        "spoof_stealth": 1.0,
+        "spoof_mid": 1.0,
+        "flood_slow": 1.0,
+        "flood_targeted": 1.0,
+        "dos_id0": 1.0
+      }
+    },
+    "2.0": {
+      "fit_A_test_B": {
+        "threshold": 8.0,
+        "flag_rate_normal_windows": 1.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_B_test_A": {
+        "threshold": 15.2417,
+        "flag_rate_normal_windows": 0.9056,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_A_test_A_in_run": {
+        "threshold": 8.0,
+        "flag_rate_normal_windows": 0.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_B_test_B_in_run": {
+        "threshold": 15.2417,
+        "flag_rate_normal_windows": 0.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "run_C_fit_C_first_60": {
+        "false_positive_rate_recovery": 0.0,
+        "spoof_low_rate": 1.0,
+        "spoof_stealth": 1.0,
+        "spoof_mid": 1.0,
+        "flood_slow": 1.0,
+        "flood_targeted": 1.0,
+        "dos_id0": 1.0
+      },
+      "run_C_fit_B_first_120": {
+        "false_positive_rate_recovery": 0.0,
+        "spoof_low_rate": 1.0,
+        "spoof_stealth": 1.0,
+        "spoof_mid": 1.0,
+        "flood_slow": 1.0,
+        "flood_targeted": 1.0,
+        "dos_id0": 1.0
+      }
+    },
+    "2.25": {
+      "fit_A_test_B": {
+        "threshold": 9.0,
+        "flag_rate_normal_windows": 1.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_B_test_A": {
+        "threshold": 17.147,
+        "flag_rate_normal_windows": 0.3556,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_A_test_A_in_run": {
+        "threshold": 9.0,
+        "flag_rate_normal_windows": 0.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_B_test_B_in_run": {
+        "threshold": 17.147,
+        "flag_rate_normal_windows": 0.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "run_C_fit_C_first_60": {
+        "false_positive_rate_recovery": 0.0,
+        "spoof_low_rate": 1.0,
+        "spoof_stealth": 1.0,
+        "spoof_mid": 1.0,
+        "flood_slow": 1.0,
+        "flood_targeted": 1.0,
+        "dos_id0": 1.0
+      },
+      "run_C_fit_B_first_120": {
+        "false_positive_rate_recovery": 0.0,
+        "spoof_low_rate": 1.0,
+        "spoof_stealth": 1.0,
+        "spoof_mid": 1.0,
+        "flood_slow": 1.0,
+        "flood_targeted": 1.0,
+        "dos_id0": 1.0
+      }
+    },
+    "2.5": {
+      "fit_A_test_B": {
+        "threshold": 10.0,
+        "flag_rate_normal_windows": 0.9972,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_B_test_A": {
+        "threshold": 19.0522,
+        "flag_rate_normal_windows": 0.0333,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_A_test_A_in_run": {
+        "threshold": 10.0,
+        "flag_rate_normal_windows": 0.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_B_test_B_in_run": {
+        "threshold": 19.0522,
+        "flag_rate_normal_windows": 0.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "run_C_fit_C_first_60": {
+        "false_positive_rate_recovery": 0.0,
+        "spoof_low_rate": 1.0,
+        "spoof_stealth": 1.0,
+        "spoof_mid": 1.0,
+        "flood_slow": 1.0,
+        "flood_targeted": 1.0,
+        "dos_id0": 1.0
+      },
+      "run_C_fit_B_first_120": {
+        "false_positive_rate_recovery": 0.0,
+        "spoof_low_rate": 1.0,
+        "spoof_stealth": 1.0,
+        "spoof_mid": 1.0,
+        "flood_slow": 1.0,
+        "flood_targeted": 1.0,
+        "dos_id0": 1.0
+      }
+    },
+    "3.0": {
+      "fit_A_test_B": {
+        "threshold": 12.0,
+        "flag_rate_normal_windows": 0.9972,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_B_test_A": {
+        "threshold": 22.8626,
+        "flag_rate_normal_windows": 0.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_A_test_A_in_run": {
+        "threshold": 12.0,
+        "flag_rate_normal_windows": 0.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_B_test_B_in_run": {
+        "threshold": 22.8626,
+        "flag_rate_normal_windows": 0.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "run_C_fit_C_first_60": {
+        "false_positive_rate_recovery": 0.0,
+        "spoof_low_rate": 1.0,
+        "spoof_stealth": 1.0,
+        "spoof_mid": 1.0,
+        "flood_slow": 1.0,
+        "flood_targeted": 1.0,
+        "dos_id0": 1.0
+      },
+      "run_C_fit_B_first_120": {
+        "false_positive_rate_recovery": 0.0,
+        "spoof_low_rate": 1.0,
+        "spoof_stealth": 0.432,
+        "spoof_mid": 1.0,
+        "flood_slow": 1.0,
+        "flood_targeted": 1.0,
+        "dos_id0": 1.0
+      }
+    },
+    "4.0": {
+      "fit_A_test_B": {
+        "threshold": 16.0,
+        "flag_rate_normal_windows": 0.5333,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_B_test_A": {
+        "threshold": 30.4835,
+        "flag_rate_normal_windows": 0.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_A_test_A_in_run": {
+        "threshold": 16.0,
+        "flag_rate_normal_windows": 0.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_B_test_B_in_run": {
+        "threshold": 30.4835,
+        "flag_rate_normal_windows": 0.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "run_C_fit_C_first_60": {
+        "false_positive_rate_recovery": 0.0,
+        "spoof_low_rate": 1.0,
+        "spoof_stealth": 1.0,
+        "spoof_mid": 1.0,
+        "flood_slow": 1.0,
+        "flood_targeted": 1.0,
+        "dos_id0": 1.0
+      },
+      "run_C_fit_B_first_120": {
+        "false_positive_rate_recovery": 0.0,
+        "spoof_low_rate": 0.659,
+        "spoof_stealth": 0.273,
+        "spoof_mid": 0.727,
+        "flood_slow": 1.0,
+        "flood_targeted": 1.0,
+        "dos_id0": 1.0
+      }
+    }
+  },
+  "consistency": {
+    "S0_rf_synthetic_seed42_equals_stored": true,
+    "S2_rf_synth_plus_injection_aug_seed42_equals_stored": true,
+    "P_AB_rf_physical_A_plus_B_seed42_equals_stored": true,
+    "S3b_zscore_fit_on_C_baseline_factor2_equals_stored": true,
+    "S3b_zscore_fit_on_B_baseline_factor2_equals_stored": true,
+    "fit_A_test_B_factor2_equals_stored": true,
+    "fit_B_test_A_factor2_equals_stored": true
+  }
+}

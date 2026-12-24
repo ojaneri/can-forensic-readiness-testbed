@@ -114,8 +114,8 @@ def svg_confusion(matrix, out):
 
 def main():
     ap=argparse.ArgumentParser(description='Rule-based forensic triage baseline for the software-defined CAN dataset.')
-    ap.add_argument('--input', default='/var/www/html/admin.janeri.com.br/adriana/artigo/testbed/dataset/all_frames_normalized.csv')
-    ap.add_argument('--outdir', default='/var/www/html/admin.janeri.com.br/adriana/artigo/testbed/analysis')
+    ap.add_argument('--input', default=str(Path(__file__).resolve().parents[2] / 'dataset' / 'all_frames_normalized.csv'))
+    ap.add_argument('--outdir', default=str(Path(__file__).resolve().parents[1]))
     ap.add_argument('--window-s', type=float, default=1.0)
     args=ap.parse_args()
     outdir=Path(args.outdir); (outdir/'tables').mkdir(parents=True, exist_ok=True); (outdir/'figures').mkdir(parents=True, exist_ok=True)

@@ -12,12 +12,13 @@ Earlier paper candidate (v6). The CCECE 2027 manuscript that cites this artifact
 
 ## Main links
 
-- Paper v6 PDF: `paper/article_ieee_v6.pdf`
-- Paper v6 LaTeX: `paper/article_ieee_v6.tex`
+- Earlier draft v6 PDF (not the CCECE 2027 manuscript): `paper/article_ieee_v6.pdf`
+- Earlier draft v6 LaTeX: `paper/article_ieee_v6.tex`
+- Which command produces which result: `REPRODUCE.md`
 - Zenodo concept DOI: https://doi.org/10.5281/zenodo.20541106
 - GitHub repository: https://github.com/ojaneri/can-forensic-readiness-testbed
 - Demo GIF: `demo-icsim-spoof/demo-icsim-spoof-preview.gif`
-- Overleaf package: `paper/overleaf_article_ieee_v6.zip`
+- Earlier draft v6 Overleaf package: `paper/overleaf_article_ieee_v6.zip`
 
 ## Scope and safety boundary
 

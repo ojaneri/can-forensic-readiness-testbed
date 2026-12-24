@@ -102,3 +102,41 @@ Run it after the commands above. Result: fitted on the first 120 windows of run 
 (threshold 8.0); fitted on run B it flags 90.6 % (326 of 360) of the normal windows of run A (threshold 15.24), through the speed
 standard deviation alone. The ECU speed profile is random in run A and smooth in runs B and C, so the failures coincide with that
 change; no run isolates it. In-run references (fit and test on the same run) flag 0 % of the normal windows.
+
+## Post-hoc sweeps of the forest seed and the z-score factor (v0.5.9)
+
+`scripts/sweeps_v059.py` (written 2026-12-24, after the review of the paper; it changes no earlier file) re-runs the frozen
+recipes of `strategies_eval_C.py` and `strategies_eval_B.py` with one constant changed: the forest `random_state`
+(seeds 0-9; 42 is the reported seed) or the z-score factor (1.0, 1.5, 2.0 = frozen, 2.25, 2.5, 3.0, 4.0 instead of 2.0).
+At seed 42 and factor 2.0 it reproduces the stored `derived_strategies_eval_C.json` and
+`derived_zscore_reverse_direction.json` (the `consistency` block of the output; exit status 1 otherwise).
+Run it after the five commands above and `zscore_reverse_direction.py`; it writes `runs/2026-11-05_runC/derived_sweeps_v059.json`
+(its console output is in `derived_sweeps_v059_stdout.txt`, about 80 s on one 8-vCPU host). Software of the deposited
+output: Python 3.12.3, numpy 2.4.6, scikit-learn 1.9.0; other versions can give other forests.
+
+Forest rows, seeds 0-9, fraction of each attacker's 44 windows decided correctly (S5, S20, S50: spoofing at 5, 20, 50 Hz;
+F10, F100: flooding at 10 and 100 Hz; D: ID 0x000 at 500 Hz); recovery false positives were 0 in every seed:
+
+- RF synthetic: S5, S20, S50, F10 and D are 0 in all 10 seeds; F100 ranges 0.0 to 1.0 (median 0.78; 1.0 in 1 seed, 0.0 in 4).
+- RF synthetic + injection augmentation (augmentation seed fixed at 2026): S5 and S20 are 1.0 in all 10 seeds; S50 ranges
+  0.023 to 1.0 (median 0.91; 1.0 in 2 seeds); F100 ranges 0.955 to 1.0 (1.0 in 9 seeds); F10 and D are 0 in all seeds.
+  With the augmentation seed set equal to the forest seed: S50 0.023 to 1.0 (median 0.97; 1.0 in 5 seeds); F100 0.773 to 1.0 (1.0 in 8 seeds).
+- RF physical (runs A + B): the same values in all 10 seeds (S50, F100 and D 1.0; the others 0.0).
+
+Z-score detector, fraction of normal windows flagged (the first 120 windows of the fitting run; run C: 60 windows of
+run C or the first 120 of run B):
+
+| factor | A to B | B to A | run C, fit on B: S5 / S20 / S50 detected |
+|---|---|---|---|
+| 1.0 | 1.000 | 1.000 | 1.0 / 1.0 / 1.0 |
+| 1.5 | 1.000 | 1.000 | 1.0 / 1.0 / 1.0 |
+| 2.0 (frozen) | 1.000 | 0.906 | 1.0 / 1.0 / 1.0 |
+| 2.25 | 1.000 | 0.356 | 1.0 / 1.0 / 1.0 |
+| 2.5 | 0.997 | 0.033 | 1.0 / 1.0 / 1.0 |
+| 3.0 | 0.997 | 0.000 | 1.0 / 1.0 / 0.432 |
+| 4.0 | 0.533 | 0.000 | 0.659 / 0.727 / 0.273 |
+
+Run C fitted on its own first 60 windows flagged no recovery window and every attacker window at every factor. All attack
+windows of runs A and B are flagged at every factor. The in-run false-positive rate of run A is 0.003 at factor 1.0 and
+0 above. A to B flags at least 53 % of run B's normal windows at every factor tested (1.0 to 4.0). B to A falls to 3.3 % at
+2.5 with no loss on run C; the detector fitted on run B starts losing run C spoofing windows at 3.0.
