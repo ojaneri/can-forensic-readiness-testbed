@@ -13,13 +13,33 @@ S0_rf_synthetic {"false_positive_rate_recovery": {"min": 0.0, "median": 0.0, "ma
 S2_rf_synth_plus_injection_aug__aug_fixed_2026 {"false_positive_rate_recovery": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}, "spoof_low_rate": {"min": 1.0, "median": 1.0, "max": 1.0, "n_seeds_equal_1": 10, "n_seeds_equal_0": 0}, "spoof_stealth": {"min": 0.023, "median": 0.909, "max": 1.0, "n_seeds_equal_1": 2, "n_seeds_equal_0": 0}, "spoof_mid": {"min": 1.0, "median": 1.0, "max": 1.0, "n_seeds_equal_1": 10, "n_seeds_equal_0": 0}, "flood_slow": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}, "flood_targeted": {"min": 0.955, "median": 1.0, "max": 1.0, "n_seeds_equal_1": 9, "n_seeds_equal_0": 0}, "dos_id0": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}}
 S2_rf_synth_plus_injection_aug__aug_seed_equals_rf_seed {"false_positive_rate_recovery": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}, "spoof_low_rate": {"min": 1.0, "median": 1.0, "max": 1.0, "n_seeds_equal_1": 10, "n_seeds_equal_0": 0}, "spoof_stealth": {"min": 0.023, "median": 0.966, "max": 1.0, "n_seeds_equal_1": 5, "n_seeds_equal_0": 0}, "spoof_mid": {"min": 1.0, "median": 1.0, "max": 1.0, "n_seeds_equal_1": 10, "n_seeds_equal_0": 0}, "flood_slow": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}, "flood_targeted": {"min": 0.773, "median": 1.0, "max": 1.0, "n_seeds_equal_1": 8, "n_seeds_equal_0": 0}, "dos_id0": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}}
 P_AB_rf_physical_A_plus_B {"false_positive_rate_recovery": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}, "spoof_low_rate": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}, "spoof_stealth": {"min": 1.0, "median": 1.0, "max": 1.0, "n_seeds_equal_1": 10, "n_seeds_equal_0": 0}, "spoof_mid": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}, "flood_slow": {"min": 0.0, "median": 0.0, "max": 0.0, "n_seeds_equal_1": 0, "n_seeds_equal_0": 10}, "flood_targeted": {"min": 1.0, "median": 1.0, "max": 1.0, "n_seeds_equal_1": 10, "n_seeds_equal_0": 0}, "dos_id0": {"min": 1.0, "median": 1.0, "max": 1.0, "n_seeds_equal_1": 10, "n_seeds_equal_0": 0}}
+runs A/B seed 42 done
+runs A/B seed 0 done
+runs A/B seed 1 done
+runs A/B seed 2 done
+runs A/B seed 3 done
+runs A/B seed 4 done
+runs A/B seed 5 done
+runs A/B seed 6 done
+runs A/B seed 7 done
+runs A/B seed 8 done
+runs A/B seed 9 done
+S0_rf_synthetic_run_A {"recall_normal": [1.0, 1.0, 1.0], "recall_spoofing": [0.0, 0.0, 0.0], "recall_flooding": [1.0, 0.8083, 1.0]}
+S1_rf_no_speed_avg_run_A {"recall_normal": [1.0, 1.0, 1.0], "recall_spoofing": [0.0, 0.0, 0.0], "recall_flooding": [1.0, 1.0, 1.0]}
+S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_A {"recall_normal": [1.0, 1.0, 1.0], "recall_spoofing": [1.0, 1.0, 1.0], "recall_flooding": [1.0, 1.0, 1.0]}
+S3_isolation_forest_run_A {"false_positive_rate_heldout_normal": [0.0083, 0.0042, 0.0125], "detection_rate_spoofing": [0.975, 0.075, 1.0], "detection_rate_flooding": [0.0667, 0.0167, 0.1583]}
+S0_rf_synthetic_run_B {"recall_normal": [1.0, 1.0, 1.0], "recall_spoofing": [0.0, 0.0, 0.0], "recall_flooding": [1.0, 0.8833, 1.0]}
+S1_rf_no_speed_avg_run_B {"recall_normal": [1.0, 1.0, 1.0], "recall_spoofing": [0.0, 0.0, 0.0], "recall_flooding": [1.0, 1.0, 1.0]}
+S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_B {"recall_normal": [1.0, 1.0, 1.0], "recall_spoofing": [1.0, 1.0, 1.0], "recall_flooding": [1.0, 1.0, 1.0]}
+S3_isolation_forest_run_B {"false_positive_rate_heldout_normal": [0.0, 0.0, 0.0], "detection_rate_spoofing": [0.4833, 0.95, 0.975], "detection_rate_flooding": [0.0083, 0.0, 0.0083]}
 factor 1.0 {"fit_A_test_B": 1.0, "fit_B_test_A": 1.0, "fit_A_test_A_in_run": 0.0028, "fit_B_test_B_in_run": 0.0, "run_C_fit_C_first_60": 0.0, "run_C_fit_B_first_120": 0.0}
 factor 1.5 {"fit_A_test_B": 1.0, "fit_B_test_A": 1.0, "fit_A_test_A_in_run": 0.0, "fit_B_test_B_in_run": 0.0, "run_C_fit_C_first_60": 0.0, "run_C_fit_B_first_120": 0.0}
 factor 2.0 {"fit_A_test_B": 1.0, "fit_B_test_A": 0.9056, "fit_A_test_A_in_run": 0.0, "fit_B_test_B_in_run": 0.0, "run_C_fit_C_first_60": 0.0, "run_C_fit_B_first_120": 0.0}
 factor 2.25 {"fit_A_test_B": 1.0, "fit_B_test_A": 0.3556, "fit_A_test_A_in_run": 0.0, "fit_B_test_B_in_run": 0.0, "run_C_fit_C_first_60": 0.0, "run_C_fit_B_first_120": 0.0}
 factor 2.5 {"fit_A_test_B": 0.9972, "fit_B_test_A": 0.0333, "fit_A_test_A_in_run": 0.0, "fit_B_test_B_in_run": 0.0, "run_C_fit_C_first_60": 0.0, "run_C_fit_B_first_120": 0.0}
+factor 2.6 {"fit_A_test_B": 0.9972, "fit_B_test_A": 0.0, "fit_A_test_A_in_run": 0.0, "fit_B_test_B_in_run": 0.0, "run_C_fit_C_first_60": 0.0, "run_C_fit_B_first_120": 0.0}
+factor 2.7 {"fit_A_test_B": 0.9972, "fit_B_test_A": 0.0, "fit_A_test_A_in_run": 0.0, "fit_B_test_B_in_run": 0.0, "run_C_fit_C_first_60": 0.0, "run_C_fit_B_first_120": 0.0}
 factor 3.0 {"fit_A_test_B": 0.9972, "fit_B_test_A": 0.0, "fit_A_test_A_in_run": 0.0, "fit_B_test_B_in_run": 0.0, "run_C_fit_C_first_60": 0.0, "run_C_fit_B_first_120": 0.0}
 factor 4.0 {"fit_A_test_B": 0.5333, "fit_B_test_A": 0.0, "fit_A_test_A_in_run": 0.0, "fit_B_test_B_in_run": 0.0, "run_C_fit_C_first_60": 0.0, "run_C_fit_B_first_120": 0.0}
-consistency {"S0_rf_synthetic_seed42_equals_stored": true, "S2_rf_synth_plus_injection_aug_seed42_equals_stored": true, "P_AB_rf_physical_A_plus_B_seed42_equals_stored": true, "S3b_zscore_fit_on_C_baseline_factor2_equals_stored": true, "S3b_zscore_fit_on_B_baseline_factor2_equals_stored": true, "fit_A_test_B_factor2_equals_stored": true, "fit_B_test_A_factor2_equals_stored": true}
+consistency {"S0_rf_synthetic_seed42_equals_stored": true, "S2_rf_synth_plus_injection_aug_seed42_equals_stored": true, "P_AB_rf_physical_A_plus_B_seed42_equals_stored": true, "S3b_zscore_fit_on_C_baseline_factor2_equals_stored": true, "S3b_zscore_fit_on_B_baseline_factor2_equals_stored": true, "fit_A_test_B_factor2_equals_stored": true, "fit_B_test_A_factor2_equals_stored": true, "runA_S0_seed42_cm_equals_stored": true, "runA_S1_seed42_cm_equals_stored": true, "runA_S2_seed42_cm_equals_stored": true, "runA_S3_seed42_equals_stored": true, "runB_S0_seed42_cm_equals_stored": true, "runB_S2_seed42_cm_equals_stored": true, "runB_S3_seed42_equals_stored": true}
 wrote physical-bench/runs/2026-11-05_runC/derived_sweeps_v059.json
-exit=0

@@ -11,9 +11,12 @@ features, RF hyperparameters (200 trees, max_depth 12, class_weight balanced), t
 (rng seed 2026, 25 % of normal windows, 50 injected frames of 180-200 km/h), zfit/zflag and the window sets of run C.
 Only the seed (RF random_state; second variant: also the augmentation rng) or the factor changes.
 
-Seeds swept: 42 (reported) and 0..9. Factors swept: 1.0, 1.5, 2.0 (frozen), 2.25, 2.5, 3.0, 4.0.
-At seed 42 / factor 2.0 the script must reproduce the stored derived_strategies_eval_C.json and
-derived_zscore_reverse_direction.json; the check is written to the output ("consistency").
+Seeds swept: 42 (reported) and 0..9. Factors swept: 1.0, 1.5, 2.0 (frozen), 2.25, 2.5, 2.6, 2.7, 3.0, 4.0
+(2.6 and 2.7 were added after the review of the draft citing v0.5.9, because the coarse grid hid where the run C loss starts).
+A third block (added in the same review) repeats the forest rows on runs A and B (S0, S1 without the speed-average
+features, S2 with the augmentation fixed at 2026) and the IsolationForest of S3 over the same seeds.
+At seed 42 / factor 2.0 the script must reproduce the stored derived_strategies_eval_C.json, derived_strategies_eval.json,
+derived_strategies_eval_B.json and derived_zscore_reverse_direction.json; the check is written to the output ("consistency").
 
 Needs the normalized CSVs written by normalize_and_eval.py (A), strategies_eval_B.py (B) and strategies_eval_C.py (C).
 usage (repository root): python3 physical-bench/scripts/sweeps_v059.py
@@ -27,7 +30,9 @@ import sklearn
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "analysis/scripts"))
 import rf_baseline as rb
-from sklearn.ensemble import RandomForestClassifier
+from sklearn.ensemble import RandomForestClassifier, IsolationForest
+from sklearn.preprocessing import StandardScaler
+from sklearn.metrics import confusion_matrix
 
 RUN_A = ROOT / "physical-bench/runs/2026-11-05_runA"
 RUN_B = ROOT / "physical-bench/runs/2026-11-05_runB"
@@ -35,7 +40,7 @@ RUN_C = ROOT / "physical-bench/runs/2026-11-05_runC"
 SYN = ROOT / "dataset/all_frames_normalized.csv"
 F = rb.FEATURE_NAMES
 SEEDS = [42] + list(range(10))
-FACTORS = [1.0, 1.5, 2.0, 2.25, 2.5, 3.0, 4.0]
+FACTORS = [1.0, 1.5, 2.0, 2.25, 2.5, 2.6, 2.7, 3.0, 4.0]
 EXPECTED = {"spoof_low_rate": 1, "spoof_stealth": 1, "spoof_mid": 1, "flood_slow": 2, "flood_targeted": 2, "dos_id0": 2}
 
 
@@ -141,6 +146,49 @@ for name, d in seedres.items():
     print(name, json.dumps(out["seed_sweep"][name]["summary_seeds_0_to_9"]))
 
 
+# ---------------- 3. runs A and B: forest rows and IsolationForest over the seeds ----------------
+# (verbatim recipes of strategies_eval.py / strategies_eval_B.py; only the seed changes)
+DROP = {"mean_speed", "min_speed", "std_speed", "speed_count"}
+cols1 = [i for i, f in enumerate(F) if f not in DROP]
+held = np.r_[120:180, 420:600]  # held-out normal windows of runs A and B
+
+
+def rec(y, pred):
+    cm = confusion_matrix(y, pred, labels=[0, 1, 2])
+    return {"recall_normal": round(float(cm[0, 0] / cm[0].sum()), 4), "recall_spoofing": round(float(cm[1, 1] / cm[1].sum()), 4),
+            "recall_flooding": round(float(cm[2, 2] / cm[2].sum()), 4), "cm": cm.tolist()}
+
+
+def iso_rates(X, seed):
+    sc = StandardScaler().fit(X[:120])
+    flag = IsolationForest(n_estimators=200, contamination=0.01, random_state=seed).fit(sc.transform(X[:120])).predict(sc.transform(X)) == -1
+    return {"false_positive_rate_heldout_normal": round(float(flag[held].mean()), 4), "detection_rate_spoofing": round(float(flag[180:300].mean()), 4),
+            "detection_rate_flooding": round(float(flag[300:420].mean()), 4)}
+
+
+ab = {}
+for s in SEEDS:
+    row = {}
+    for run, X, y in (("A", XA, yA), ("B", XB, yB)):
+        row["S0_rf_synthetic_run_" + run] = rec(y, RF(s).fit(Xs, ys).predict(X))
+        row["S1_rf_no_speed_avg_run_" + run] = rec(y, RF(s).fit(Xs[:, cols1], ys).predict(X[:, cols1]))
+        row["S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_" + run] = rec(
+            y, RF(s).fit(np.vstack([Xs, Xa42]), np.concatenate([ys, ya42])).predict(X))
+        row["S3_isolation_forest_run_" + run] = iso_rates(X, s)
+    ab[s] = row
+    print("runs A/B seed", s, "done", flush=True)
+ab_summary = {}
+for key in ab[42]:
+    met = [k for k in ab[42][key] if k != "cm"]
+    others = [ab[s][key] for s in SEEDS if s != 42]
+    ab_summary[key] = {m: {"seed_42": ab[42][key][m], "min_seeds_0_to_9": min(r[m] for r in others),
+                           "median_seeds_0_to_9": float(np.median([r[m] for r in others])), "max_seeds_0_to_9": max(r[m] for r in others)}
+                       for m in met}
+out["runs_A_B_seed_sweep"] = {"per_seed": {str(s): ab[s] for s in SEEDS}, "summary": ab_summary}
+for k, v in ab_summary.items():
+    print(k, json.dumps({m: [x["seed_42"], x["min_seeds_0_to_9"], x["max_seeds_0_to_9"]] for m, x in v.items()}))
+
+
 # ---------------- 2. z-score factor sweep ----------------
 def zfit(X, factor):  # zfit of strategies_eval_B.py with the constant 2.0 made a parameter
     mu = X.mean(0)
@@ -189,6 +237,18 @@ for key, tag in [("S3b_zscore_fit_on_C_baseline", "run_C_fit_C_first_60"), ("S3b
 rev = json.loads((RUN_A / "derived_zscore_reverse_direction.json").read_text())
 cons["fit_A_test_B_factor2_equals_stored"] = (rev["fit_on_A_applied_to_B_(paper_direction)"]["flag_rate_all_normal_windows"] == zs["2.0"]["fit_A_test_B"]["flag_rate_normal_windows"])
 cons["fit_B_test_A_factor2_equals_stored"] = (rev["fit_on_B_applied_to_A_(reverse)"]["flag_rate_all_normal_windows"] == zs["2.0"]["fit_B_test_A"]["flag_rate_normal_windows"])
+stA = json.loads((RUN_A / "derived_strategies_eval.json").read_text())
+stB = json.loads((RUN_B / "derived_strategies_eval_B.json").read_text())
+cons["runA_S0_seed42_cm_equals_stored"] = ab[42]["S0_rf_synthetic_run_A"]["cm"] == stA["S0_rf_synth"]["cm"]
+cons["runA_S1_seed42_cm_equals_stored"] = ab[42]["S1_rf_no_speed_avg_run_A"]["cm"] == stA["S1_rf_no_speed_avg"]["cm"]
+cons["runA_S2_seed42_cm_equals_stored"] = ab[42]["S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_A"]["cm"] == stA["S2_rf_synth_plus_injection_aug"]["cm"]
+cons["runA_S3_seed42_equals_stored"] = ab[42]["S3_isolation_forest_run_A"] == stA["S3_oneclass"]
+cons["runB_S0_seed42_cm_equals_stored"] = ab[42]["S0_rf_synthetic_run_B"]["cm"] == stB["S0"]["cm"]
+cons["runB_S2_seed42_cm_equals_stored"] = ab[42]["S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_B"]["cm"] == stB["S2"]["cm"]
+cons["runB_S3_seed42_equals_stored"] = all(stB["S3_iforest_fit_on_B_baseline"][k] == v for k, v in
+    {"false_positive_rate": ab[42]["S3_isolation_forest_run_B"]["false_positive_rate_heldout_normal"],
+     "detect_spoofing": ab[42]["S3_isolation_forest_run_B"]["detection_rate_spoofing"],
+     "detect_flooding": ab[42]["S3_isolation_forest_run_B"]["detection_rate_flooding"]}.items())
 out["consistency"] = cons
 print("consistency", json.dumps(cons))
 (RUN_C / "derived_sweeps_v059.json").write_text(json.dumps(out, indent=2))

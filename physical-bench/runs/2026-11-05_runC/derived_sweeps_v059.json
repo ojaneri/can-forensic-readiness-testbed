@@ -24,6 +24,8 @@
     2.0,
     2.25,
     2.5,
+    2.6,
+    2.7,
     3.0,
     4.0
   ],
@@ -896,6 +898,1756 @@
       }
     }
   },
+  "runs_A_B_seed_sweep": {
+    "per_seed": {
+      "42": {
+        "S0_rf_synthetic_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S1_rf_no_speed_avg_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 1.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              0,
+              120,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S3_isolation_forest_run_A": {
+          "false_positive_rate_heldout_normal": 0.0083,
+          "detection_rate_spoofing": 0.975,
+          "detection_rate_flooding": 0.0667
+        },
+        "S0_rf_synthetic_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S1_rf_no_speed_avg_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 1.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              0,
+              120,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S3_isolation_forest_run_B": {
+          "false_positive_rate_heldout_normal": 0.0,
+          "detection_rate_spoofing": 0.4833,
+          "detection_rate_flooding": 0.0083
+        }
+      },
+      "0": {
+        "S0_rf_synthetic_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 0.8083,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              23,
+              0,
+              97
+            ]
+          ]
+        },
+        "S1_rf_no_speed_avg_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 1.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              0,
+              120,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S3_isolation_forest_run_A": {
+          "false_positive_rate_heldout_normal": 0.0042,
+          "detection_rate_spoofing": 0.95,
+          "detection_rate_flooding": 0.0333
+        },
+        "S0_rf_synthetic_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 0.8833,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              14,
+              0,
+              106
+            ]
+          ]
+        },
+        "S1_rf_no_speed_avg_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 1.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              0,
+              120,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S3_isolation_forest_run_B": {
+          "false_positive_rate_heldout_normal": 0.0,
+          "detection_rate_spoofing": 0.975,
+          "detection_rate_flooding": 0.0
+        }
+      },
+      "1": {
+        "S0_rf_synthetic_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S1_rf_no_speed_avg_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 1.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              0,
+              120,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S3_isolation_forest_run_A": {
+          "false_positive_rate_heldout_normal": 0.0083,
+          "detection_rate_spoofing": 0.9667,
+          "detection_rate_flooding": 0.0417
+        },
+        "S0_rf_synthetic_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S1_rf_no_speed_avg_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 1.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              0,
+              120,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S3_isolation_forest_run_B": {
+          "false_positive_rate_heldout_normal": 0.0,
+          "detection_rate_spoofing": 0.975,
+          "detection_rate_flooding": 0.0
+        }
+      },
+      "2": {
+        "S0_rf_synthetic_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 0.9917,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              119
+            ]
+          ]
+        },
+        "S1_rf_no_speed_avg_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 1.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              0,
+              120,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S3_isolation_forest_run_A": {
+          "false_positive_rate_heldout_normal": 0.0042,
+          "detection_rate_spoofing": 0.9583,
+          "detection_rate_flooding": 0.0667
+        },
+        "S0_rf_synthetic_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 0.9667,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              116
+            ]
+          ]
+        },
+        "S1_rf_no_speed_avg_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 1.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              0,
+              120,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S3_isolation_forest_run_B": {
+          "false_positive_rate_heldout_normal": 0.0,
+          "detection_rate_spoofing": 0.975,
+          "detection_rate_flooding": 0.0
+        }
+      },
+      "3": {
+        "S0_rf_synthetic_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S1_rf_no_speed_avg_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 1.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              0,
+              120,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S3_isolation_forest_run_A": {
+          "false_positive_rate_heldout_normal": 0.0125,
+          "detection_rate_spoofing": 1.0,
+          "detection_rate_flooding": 0.1583
+        },
+        "S0_rf_synthetic_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S1_rf_no_speed_avg_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 1.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              0,
+              120,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S3_isolation_forest_run_B": {
+          "false_positive_rate_heldout_normal": 0.0,
+          "detection_rate_spoofing": 0.975,
+          "detection_rate_flooding": 0.0
+        }
+      },
+      "4": {
+        "S0_rf_synthetic_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S1_rf_no_speed_avg_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 1.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              0,
+              120,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S3_isolation_forest_run_A": {
+          "false_positive_rate_heldout_normal": 0.0042,
+          "detection_rate_spoofing": 0.075,
+          "detection_rate_flooding": 0.0167
+        },
+        "S0_rf_synthetic_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S1_rf_no_speed_avg_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 1.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              0,
+              120,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S3_isolation_forest_run_B": {
+          "false_positive_rate_heldout_normal": 0.0,
+          "detection_rate_spoofing": 0.975,
+          "detection_rate_flooding": 0.0
+        }
+      },
+      "5": {
+        "S0_rf_synthetic_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S1_rf_no_speed_avg_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 1.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              0,
+              120,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S3_isolation_forest_run_A": {
+          "false_positive_rate_heldout_normal": 0.0083,
+          "detection_rate_spoofing": 0.9917,
+          "detection_rate_flooding": 0.0583
+        },
+        "S0_rf_synthetic_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S1_rf_no_speed_avg_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 1.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              0,
+              120,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S3_isolation_forest_run_B": {
+          "false_positive_rate_heldout_normal": 0.0,
+          "detection_rate_spoofing": 0.975,
+          "detection_rate_flooding": 0.0
+        }
+      },
+      "6": {
+        "S0_rf_synthetic_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S1_rf_no_speed_avg_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 1.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              0,
+              120,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S3_isolation_forest_run_A": {
+          "false_positive_rate_heldout_normal": 0.0083,
+          "detection_rate_spoofing": 0.9833,
+          "detection_rate_flooding": 0.075
+        },
+        "S0_rf_synthetic_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S1_rf_no_speed_avg_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 1.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              0,
+              120,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S3_isolation_forest_run_B": {
+          "false_positive_rate_heldout_normal": 0.0,
+          "detection_rate_spoofing": 0.975,
+          "detection_rate_flooding": 0.0083
+        }
+      },
+      "7": {
+        "S0_rf_synthetic_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 0.8083,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              23,
+              0,
+              97
+            ]
+          ]
+        },
+        "S1_rf_no_speed_avg_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 1.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              0,
+              120,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S3_isolation_forest_run_A": {
+          "false_positive_rate_heldout_normal": 0.0042,
+          "detection_rate_spoofing": 0.95,
+          "detection_rate_flooding": 0.05
+        },
+        "S0_rf_synthetic_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 0.9333,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              112
+            ]
+          ]
+        },
+        "S1_rf_no_speed_avg_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 1.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              0,
+              120,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S3_isolation_forest_run_B": {
+          "false_positive_rate_heldout_normal": 0.0,
+          "detection_rate_spoofing": 0.95,
+          "detection_rate_flooding": 0.0
+        }
+      },
+      "8": {
+        "S0_rf_synthetic_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 0.9917,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              119
+            ]
+          ]
+        },
+        "S1_rf_no_speed_avg_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 1.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              0,
+              120,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S3_isolation_forest_run_A": {
+          "false_positive_rate_heldout_normal": 0.0042,
+          "detection_rate_spoofing": 1.0,
+          "detection_rate_flooding": 0.1083
+        },
+        "S0_rf_synthetic_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 0.975,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              117
+            ]
+          ]
+        },
+        "S1_rf_no_speed_avg_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 1.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              0,
+              120,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S3_isolation_forest_run_B": {
+          "false_positive_rate_heldout_normal": 0.0,
+          "detection_rate_spoofing": 0.975,
+          "detection_rate_flooding": 0.0
+        }
+      },
+      "9": {
+        "S0_rf_synthetic_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S1_rf_no_speed_avg_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_A": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 1.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              0,
+              120,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S3_isolation_forest_run_A": {
+          "false_positive_rate_heldout_normal": 0.0042,
+          "detection_rate_spoofing": 0.9917,
+          "detection_rate_flooding": 0.0333
+        },
+        "S0_rf_synthetic_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S1_rf_no_speed_avg_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 0.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_B": {
+          "recall_normal": 1.0,
+          "recall_spoofing": 1.0,
+          "recall_flooding": 1.0,
+          "cm": [
+            [
+              360,
+              0,
+              0
+            ],
+            [
+              0,
+              120,
+              0
+            ],
+            [
+              0,
+              0,
+              120
+            ]
+          ]
+        },
+        "S3_isolation_forest_run_B": {
+          "false_positive_rate_heldout_normal": 0.0,
+          "detection_rate_spoofing": 0.975,
+          "detection_rate_flooding": 0.0
+        }
+      }
+    },
+    "summary": {
+      "S0_rf_synthetic_run_A": {
+        "recall_normal": {
+          "seed_42": 1.0,
+          "min_seeds_0_to_9": 1.0,
+          "median_seeds_0_to_9": 1.0,
+          "max_seeds_0_to_9": 1.0
+        },
+        "recall_spoofing": {
+          "seed_42": 0.0,
+          "min_seeds_0_to_9": 0.0,
+          "median_seeds_0_to_9": 0.0,
+          "max_seeds_0_to_9": 0.0
+        },
+        "recall_flooding": {
+          "seed_42": 1.0,
+          "min_seeds_0_to_9": 0.8083,
+          "median_seeds_0_to_9": 1.0,
+          "max_seeds_0_to_9": 1.0
+        }
+      },
+      "S1_rf_no_speed_avg_run_A": {
+        "recall_normal": {
+          "seed_42": 1.0,
+          "min_seeds_0_to_9": 1.0,
+          "median_seeds_0_to_9": 1.0,
+          "max_seeds_0_to_9": 1.0
+        },
+        "recall_spoofing": {
+          "seed_42": 0.0,
+          "min_seeds_0_to_9": 0.0,
+          "median_seeds_0_to_9": 0.0,
+          "max_seeds_0_to_9": 0.0
+        },
+        "recall_flooding": {
+          "seed_42": 1.0,
+          "min_seeds_0_to_9": 1.0,
+          "median_seeds_0_to_9": 1.0,
+          "max_seeds_0_to_9": 1.0
+        }
+      },
+      "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_A": {
+        "recall_normal": {
+          "seed_42": 1.0,
+          "min_seeds_0_to_9": 1.0,
+          "median_seeds_0_to_9": 1.0,
+          "max_seeds_0_to_9": 1.0
+        },
+        "recall_spoofing": {
+          "seed_42": 1.0,
+          "min_seeds_0_to_9": 1.0,
+          "median_seeds_0_to_9": 1.0,
+          "max_seeds_0_to_9": 1.0
+        },
+        "recall_flooding": {
+          "seed_42": 1.0,
+          "min_seeds_0_to_9": 1.0,
+          "median_seeds_0_to_9": 1.0,
+          "max_seeds_0_to_9": 1.0
+        }
+      },
+      "S3_isolation_forest_run_A": {
+        "false_positive_rate_heldout_normal": {
+          "seed_42": 0.0083,
+          "min_seeds_0_to_9": 0.0042,
+          "median_seeds_0_to_9": 0.0042,
+          "max_seeds_0_to_9": 0.0125
+        },
+        "detection_rate_spoofing": {
+          "seed_42": 0.975,
+          "min_seeds_0_to_9": 0.075,
+          "median_seeds_0_to_9": 0.975,
+          "max_seeds_0_to_9": 1.0
+        },
+        "detection_rate_flooding": {
+          "seed_42": 0.0667,
+          "min_seeds_0_to_9": 0.0167,
+          "median_seeds_0_to_9": 0.054150000000000004,
+          "max_seeds_0_to_9": 0.1583
+        }
+      },
+      "S0_rf_synthetic_run_B": {
+        "recall_normal": {
+          "seed_42": 1.0,
+          "min_seeds_0_to_9": 1.0,
+          "median_seeds_0_to_9": 1.0,
+          "max_seeds_0_to_9": 1.0
+        },
+        "recall_spoofing": {
+          "seed_42": 0.0,
+          "min_seeds_0_to_9": 0.0,
+          "median_seeds_0_to_9": 0.0,
+          "max_seeds_0_to_9": 0.0
+        },
+        "recall_flooding": {
+          "seed_42": 1.0,
+          "min_seeds_0_to_9": 0.8833,
+          "median_seeds_0_to_9": 1.0,
+          "max_seeds_0_to_9": 1.0
+        }
+      },
+      "S1_rf_no_speed_avg_run_B": {
+        "recall_normal": {
+          "seed_42": 1.0,
+          "min_seeds_0_to_9": 1.0,
+          "median_seeds_0_to_9": 1.0,
+          "max_seeds_0_to_9": 1.0
+        },
+        "recall_spoofing": {
+          "seed_42": 0.0,
+          "min_seeds_0_to_9": 0.0,
+          "median_seeds_0_to_9": 0.0,
+          "max_seeds_0_to_9": 0.0
+        },
+        "recall_flooding": {
+          "seed_42": 1.0,
+          "min_seeds_0_to_9": 1.0,
+          "median_seeds_0_to_9": 1.0,
+          "max_seeds_0_to_9": 1.0
+        }
+      },
+      "S2_rf_synth_plus_injection_aug_aug_fixed_2026_run_B": {
+        "recall_normal": {
+          "seed_42": 1.0,
+          "min_seeds_0_to_9": 1.0,
+          "median_seeds_0_to_9": 1.0,
+          "max_seeds_0_to_9": 1.0
+        },
+        "recall_spoofing": {
+          "seed_42": 1.0,
+          "min_seeds_0_to_9": 1.0,
+          "median_seeds_0_to_9": 1.0,
+          "max_seeds_0_to_9": 1.0
+        },
+        "recall_flooding": {
+          "seed_42": 1.0,
+          "min_seeds_0_to_9": 1.0,
+          "median_seeds_0_to_9": 1.0,
+          "max_seeds_0_to_9": 1.0
+        }
+      },
+      "S3_isolation_forest_run_B": {
+        "false_positive_rate_heldout_normal": {
+          "seed_42": 0.0,
+          "min_seeds_0_to_9": 0.0,
+          "median_seeds_0_to_9": 0.0,
+          "max_seeds_0_to_9": 0.0
+        },
+        "detection_rate_spoofing": {
+          "seed_42": 0.4833,
+          "min_seeds_0_to_9": 0.95,
+          "median_seeds_0_to_9": 0.975,
+          "max_seeds_0_to_9": 0.975
+        },
+        "detection_rate_flooding": {
+          "seed_42": 0.0083,
+          "min_seeds_0_to_9": 0.0,
+          "median_seeds_0_to_9": 0.0,
+          "max_seeds_0_to_9": 0.0083
+        }
+      }
+    }
+  },
   "zscore_factor_sweep": {
     "1.0": {
       "fit_A_test_B": {
@@ -1117,6 +2869,94 @@
         "dos_id0": 1.0
       }
     },
+    "2.6": {
+      "fit_A_test_B": {
+        "threshold": 10.4,
+        "flag_rate_normal_windows": 0.9972,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_B_test_A": {
+        "threshold": 19.8143,
+        "flag_rate_normal_windows": 0.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_A_test_A_in_run": {
+        "threshold": 10.4,
+        "flag_rate_normal_windows": 0.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_B_test_B_in_run": {
+        "threshold": 19.8143,
+        "flag_rate_normal_windows": 0.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "run_C_fit_C_first_60": {
+        "false_positive_rate_recovery": 0.0,
+        "spoof_low_rate": 1.0,
+        "spoof_stealth": 1.0,
+        "spoof_mid": 1.0,
+        "flood_slow": 1.0,
+        "flood_targeted": 1.0,
+        "dos_id0": 1.0
+      },
+      "run_C_fit_B_first_120": {
+        "false_positive_rate_recovery": 0.0,
+        "spoof_low_rate": 1.0,
+        "spoof_stealth": 0.886,
+        "spoof_mid": 1.0,
+        "flood_slow": 1.0,
+        "flood_targeted": 1.0,
+        "dos_id0": 1.0
+      }
+    },
+    "2.7": {
+      "fit_A_test_B": {
+        "threshold": 10.8,
+        "flag_rate_normal_windows": 0.9972,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_B_test_A": {
+        "threshold": 20.5764,
+        "flag_rate_normal_windows": 0.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_A_test_A_in_run": {
+        "threshold": 10.8,
+        "flag_rate_normal_windows": 0.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "fit_B_test_B_in_run": {
+        "threshold": 20.5764,
+        "flag_rate_normal_windows": 0.0,
+        "detect_spoofing": 1.0,
+        "detect_flooding": 1.0
+      },
+      "run_C_fit_C_first_60": {
+        "false_positive_rate_recovery": 0.0,
+        "spoof_low_rate": 1.0,
+        "spoof_stealth": 1.0,
+        "spoof_mid": 1.0,
+        "flood_slow": 1.0,
+        "flood_targeted": 1.0,
+        "dos_id0": 1.0
+      },
+      "run_C_fit_B_first_120": {
+        "false_positive_rate_recovery": 0.0,
+        "spoof_low_rate": 1.0,
+        "spoof_stealth": 0.477,
+        "spoof_mid": 1.0,
+        "flood_slow": 1.0,
+        "flood_targeted": 1.0,
+        "dos_id0": 1.0
+      }
+    },
     "3.0": {
       "fit_A_test_B": {
         "threshold": 12.0,
@@ -1213,6 +3053,13 @@
     "S3b_zscore_fit_on_C_baseline_factor2_equals_stored": true,
     "S3b_zscore_fit_on_B_baseline_factor2_equals_stored": true,
     "fit_A_test_B_factor2_equals_stored": true,
-    "fit_B_test_A_factor2_equals_stored": true
+    "fit_B_test_A_factor2_equals_stored": true,
+    "runA_S0_seed42_cm_equals_stored": true,
+    "runA_S1_seed42_cm_equals_stored": true,
+    "runA_S2_seed42_cm_equals_stored": true,
+    "runA_S3_seed42_equals_stored": true,
+    "runB_S0_seed42_cm_equals_stored": true,
+    "runB_S2_seed42_cm_equals_stored": true,
+    "runB_S3_seed42_equals_stored": true
   }
 }

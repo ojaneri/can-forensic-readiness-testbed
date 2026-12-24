@@ -107,11 +107,14 @@ change; no run isolates it. In-run references (fit and test on the same run) fla
 
 `scripts/sweeps_v059.py` (written 2026-12-24, after the review of the paper; it changes no earlier file) re-runs the frozen
 recipes of `strategies_eval_C.py` and `strategies_eval_B.py` with one constant changed: the forest `random_state`
-(seeds 0-9; 42 is the reported seed) or the z-score factor (1.0, 1.5, 2.0 = frozen, 2.25, 2.5, 3.0, 4.0 instead of 2.0).
-At seed 42 and factor 2.0 it reproduces the stored `derived_strategies_eval_C.json` and
-`derived_zscore_reverse_direction.json` (the `consistency` block of the output; exit status 1 otherwise).
+(seeds 0-9; 42 is the reported seed) or the z-score factor (1.0, 1.5, 2.0 = frozen, 2.25, 2.5, 2.6, 2.7, 3.0, 4.0 instead of 2.0;
+2.6 and 2.7 were added after the review of the draft, because the coarse grid hid where the run C loss starts). A third block
+repeats the forest rows on runs A and B (S0, S1 without the speed-average features, S2 with the augmentation fixed at 2026)
+and the IsolationForest of S3 over the same seeds. At seed 42 and factor 2.0 it reproduces the stored
+`derived_strategies_eval_C.json`, `derived_strategies_eval.json`, `derived_strategies_eval_B.json` and
+`derived_zscore_reverse_direction.json` (14 checks in the `consistency` block of the output; exit status 1 otherwise).
 Run it after the five commands above and `zscore_reverse_direction.py`; it writes `runs/2026-11-05_runC/derived_sweeps_v059.json`
-(its console output is in `derived_sweeps_v059_stdout.txt`, about 80 s on one 8-vCPU host). Software of the deposited
+(its console output is in `derived_sweeps_v059_stdout.txt`, a few minutes on one 8-vCPU host). Software of the deposited
 output: Python 3.12.3, numpy 2.4.6, scikit-learn 1.9.0; other versions can give other forests.
 
 Forest rows, seeds 0-9, fraction of each attacker's 44 windows decided correctly (S5, S20, S50: spoofing at 5, 20, 50 Hz;
@@ -133,10 +136,23 @@ run C or the first 120 of run B):
 | 2.0 (frozen) | 1.000 | 0.906 | 1.0 / 1.0 / 1.0 |
 | 2.25 | 1.000 | 0.356 | 1.0 / 1.0 / 1.0 |
 | 2.5 | 0.997 | 0.033 | 1.0 / 1.0 / 1.0 |
+| 2.6 | 0.997 | 0.000 | 1.0 / 1.0 / 0.886 |
+| 2.7 | 0.997 | 0.000 | 1.0 / 1.0 / 0.477 |
 | 3.0 | 0.997 | 0.000 | 1.0 / 1.0 / 0.432 |
 | 4.0 | 0.533 | 0.000 | 0.659 / 0.727 / 0.273 |
 
 Run C fitted on its own first 60 windows flagged no recovery window and every attacker window at every factor. All attack
 windows of runs A and B are flagged at every factor. The in-run false-positive rate of run A is 0.003 at factor 1.0 and
 0 above. A to B flags at least 53 % of run B's normal windows at every factor tested (1.0 to 4.0). B to A falls to 3.3 % at
-2.5 with no loss on run C; the detector fitted on run B starts losing run C spoofing windows at 3.0.
+2.5 with no loss on run C and to 0 at 2.6, where the detector fitted on run B already loses part of run C's 50 Hz spoofing
+(0.886; 0.477 at 2.7, 0.432 at 3.0); at 4.0 it also loses part of the 5 and 20 Hz spoofing (0.659, 0.727). So no factor tried
+gives both no false positive on run A and every attacker of run C.
+
+Runs A and B, same seeds (seed 42 = reported; range over seeds 0-9). No spoofing window is detected by the synthetic forest
+(S0) or by the forest without the speed-average features (S1) in any seed, on either run; with the injection augmentation
+(S2) all spoofing windows are detected in every seed, on either run. S0 flooding recall on runs A and B is 1.0 at seed 42 and
+down to 0.81 (A) and 0.88 (B) in other seeds. IsolationForest (fitted on the first 120 baseline windows; the paper's
+single-seed numbers are seed 42): run A spoofing 0.975 at seed 42, 0.075 to 1.0 over seeds 0-9 (0.075 in one seed, the
+other nine 0.95 to 1.0); run B spoofing 0.483 at seed 42, 0.95 to 0.975 over seeds 0-9; flooding 0.017 to 0.158 (A) and 0 to
+0.008 (B); held-out normal windows flagged 0.004 to 0.0125 (A) and 0 (B). The seeds vary only the model initialisation, not
+the capture: all numbers come from the same 600 windows per run.

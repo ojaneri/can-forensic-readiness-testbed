@@ -1,6 +1,6 @@
 # Which command produces which result
 
-Run from the repository root. `numpy` and `scikit-learn` are needed for everything that trains a model; the deposited
+Run from the repository root. `numpy` and `scikit-learn` are needed for everything that trains a model (`bench/cost/measure_cost.sh` also needs `python-can`, `lscpu`, `free` and `/usr/bin/time`); the deposited
 outputs were produced with Python 3.12.3, numpy 2.4.6 and scikit-learn 1.9.0. The commands that need the physical-bench
 CSVs follow the order in `physical-bench/README.md` (each script writes the normalized CSV that the next one reads).
 
@@ -17,12 +17,13 @@ CSVs follow the order in `physical-bench/README.md` (each script writes the norm
 | Forest trained on one run, tested on the other | `python3 physical-bench/scripts/cross_run_rf.py` | `runs/2026-11-05_runB/derived_cross_run_rf.json` |
 | Z-score detector, B-to-A direction | `python3 physical-bench/scripts/zscore_reverse_direction.py` | `runs/2026-11-05_runA/derived_zscore_reverse_direction.json` |
 | Payload-suffix versus injection-rate ablation | `python3 physical-bench/scripts/suffix_rate_ablation.py` | `runs/2026-11-05_runC/derived_suffix_ablation.json` |
-| Seed sweep of the forest rows and factor sweep of the z-score detector (v0.5.9) | `python3 physical-bench/scripts/sweeps_v059.py` | `runs/2026-11-05_runC/derived_sweeps_v059.json` |
+| Seed sweep of the forest rows and of the IsolationForest, and factor sweep of the z-score detector (v0.5.9) | `python3 physical-bench/scripts/sweeps_v059.py` | `runs/2026-11-05_runC/derived_sweeps_v059.json` |
+| One-byte tamper test of the manifest (170 distinct files; run it on a scratch copy, it edits files in place and restores them) | `cp -r . /tmp/tamper_copy && cd /tmp/tamper_copy && python3 dataset/scripts/tamper_test.py` | prints `detected 170 of 170`, exit status 0 |
 | Cost indicators (time, memory, host) | `bash bench/cost/measure_cost.sh` | `bench/cost/out/` (see `bench/cost/out/NOTE.md`) |
 
 Not reproducible from this repository alone: the physical captures (they need the bench hardware), the HCRL frames
 (Experiments 014-017: `analysis/scripts/import_hcrl.py` regenerates them from the official files, which are not
-redistributed) and the one-byte tamper test of the paper (it was run once on v0.5.8 and is not deposited).
+redistributed). The one-byte tamper test of the paper was run on v0.5.8; from v0.5.9 its script is `dataset/scripts/tamper_test.py`.
 
 Windows checkouts: the repository stores files byte for byte (`.gitattributes`: `* -text`). Do not let git convert
 line endings, or the hashes of the manifest will not match.
